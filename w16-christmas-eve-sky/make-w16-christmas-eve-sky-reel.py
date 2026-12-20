@@ -83,8 +83,8 @@ YY, XX = np.mgrid[0:CH, 0:CW].astype(np.float32)
 FAINT = [(int(RNG.integers(0, CW)), int(RNG.integers(0, HOR)), float(RNG.random() ** 2 * 150 + 20), float(RNG.random() * 6.28))
          for _ in range(160)]
 HILL = np.interp(np.arange(CW), np.linspace(0, CW, 128), fbm(77, h=4, w=128, octaves=5, base=6, wrap=False)[0])
-MOON = body_sprite("moon", 26, lon0=0.0, light=(0.0, 0.0, 1.0))
-SUPERMOON = body_sprite("moon", 42, lon0=0.0, light=(0.0, 0.0, 1.0))
+MOON = body_sprite("moon", 26, lon0=180.0, light=(0.0, 0.0, 1.0))
+SUPERMOON = body_sprite("moon", 42, lon0=180.0, light=(0.0, 0.0, 1.0))
 
 
 def xy(az, alt, center, px, alt0=0):
