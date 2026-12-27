@@ -22,7 +22,7 @@ OUT = Path(__file__).resolve().parent
 LOOP, HOR, PX, CAZ = 8.0, 298, 2.5, 50.0
 PEAK, ZHR, RAD = dt.datetime(2027, 1, 4, 3, 30), 80, (230.0, 49.0)
 EU, US = (50.0, 10.0, 1), (41.0, -75.0, -5)
-CELLS = [("11 PM · EUROPE", EU, 23), ("11 PM · US EAST", US, 23), ("3 AM · EUROPE", EU, 27), ("3 AM · US EAST", US, 27),
+CELLS = [("11 PM · EUROPE", EU, 23), ("11 PM · US EAST", US, 23), ("5 AM · EUROPE", EU, 29), ("5 AM · US EAST", US, 29),
          ("6 AM · EUROPE", EU, 30), ("6 AM · US EAST", US, 30)]
 DIPPER = [(165.93, 61.75), (165.46, 56.38), (178.46, 53.69), (183.86, 57.03), (193.51, 55.96), (200.98, 54.93), (206.89, 49.31)]
 LINES = [(0, 1), (1, 2), (2, 3), (3, 0), (3, 4), (4, 5), (5, 6)]
